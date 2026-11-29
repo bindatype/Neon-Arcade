@@ -1,5 +1,5 @@
 # Neon-Arcade
-All-in-one classical arcarde games:
+Nine all-in-one classic arcarde games:
 * Space Invaders
 * Pac Man
 * Asteroids
